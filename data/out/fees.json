@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-04T23:49:20.207Z",
+ "generated_at": "2026-12-05T00:04:18.494Z",
  "prices": {
-  "observed_at": "2026-12-04T23:49:20.208Z",
+  "observed_at": "2026-12-05T00:04:18.495Z",
   "source": "https://api.coingecko.com/api/v3/simple/price",
   "usd": {
-   "tron": 0.265777,
-   "ethereum": 1429.11,
-   "solana": 58.01,
-   "binancecoin": 432.23,
-   "polygon-ecosystem-token": 0.060847,
-   "the-open-network": 0.685595,
-   "bitcoin": 45592,
-   "tether": 0.999096,
-   "usd-coin": 0.999628
+   "tron": 0.26571,
+   "ethereum": 1414.3,
+   "solana": 57.03,
+   "binancecoin": 429.11,
+   "polygon-ecosystem-token": 0.061157,
+   "the-open-network": 0.686587,
+   "bitcoin": 45298,
+   "tether": 0.999224,
+   "usd-coin": 0.999785
   }
  },
  "networks": {
@@ -112,7 +112,7 @@
    "name": "Tether",
    "kind": "stablecoin",
    "default": true,
-   "price_usd": 0.999096,
+   "price_usd": 0.999224,
    "networks": {
     "tron": {
      "asset": "usdt",
@@ -157,7 +157,9 @@
       "new_recipient": 3.4626756444999995,
       "bandwidth_if_no_free_quota_trx": 0.09169306499999999
      },
-     "median_7d_usd": 1.873786
+     "median_7d_usd": 1.873786,
+     "stale": true,
+     "stale_reason": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 3 s. To"
     },
     "ethereum": {
      "asset": "usdt",
@@ -204,10 +206,10 @@
      },
      "median_7d_usd": 0.007459,
      "stale": true,
-     "stale_reason": "anomaly_822.9x_7d_median",
+     "stale_reason": "anomaly_354.1x_7d_median",
      "rejected": {
-      "fee_usd": 6.180728842144663,
-      "observed_at": "2026-12-04T23:49:20.207Z"
+      "fee_usd": 2.659633409341261,
+      "observed_at": "2026-12-05T00:04:18.494Z"
      }
     },
     "solana": {
@@ -215,10 +217,10 @@
      "network": "solana",
      "name": "Solana (SPL)",
      "native": "SOL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.0000052498,
-     "fee_usd": 0.000304540898,
-     "price_usd": 58.01,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.0000080002,
+     "fee_usd": 0.000456251406,
+     "price_usd": 57.03,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
       "new_recipient_rent_sol": 0.00148844
@@ -226,12 +228,12 @@
      "breakdown": {
       "base_fee_lamports": 5000,
       "priority_fee_microlamports_per_cu": {
-       "p50": 0,
-       "p75": 1249,
-       "p90": 70538
+       "p50": 15000,
+       "p75": 15001,
+       "p90": 15001
       },
       "compute_units": 200000,
-      "tip_lamports": 250,
+      "tip_lamports": 3000,
       "samples": 150,
       "note": "A first transfer to a wallet that has never held this token also pays the token-account rent (refundable only by closing the account)."
      },
@@ -248,7 +250,7 @@
      ],
      "flags": [],
      "cases_usd": {
-      "new_recipient_rent_sol": 0.08634440439999999
+      "new_recipient_rent_sol": 0.0848857332
      },
      "median_7d_usd": 0.000355
     },
@@ -257,21 +259,21 @@
      "network": "bsc",
      "name": "BNB Smart Chain (BEP-20)",
      "native": "BNB",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.0000017437,
-     "fee_usd": 0.000753679451,
-     "price_usd": 432.23,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.000001743707742028,
+     "fee_usd": 0.0007482424291816351,
+     "price_usd": 429.11,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.0000017437,
-      "new_recipient": 0.0000025902,
+      "existing_recipient": 0.000001743707742028,
+      "new_recipient": 0.000002590211500488,
       "fast_90th_pct_tip": 0.0000026068315
      },
      "breakdown": {
       "base_fee_gwei": 0,
-      "priority_tip_gwei": 0.05,
+      "priority_tip_gwei": 0.050000222,
       "tip_90th_pct_gwei": 0.07475,
-      "gas_price_gwei": 0.05,
+      "gas_price_gwei": 0.050000222,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 34874,
       "gas_new_recipient": 51804,
@@ -291,9 +293,9 @@
      ],
      "flags": [],
      "cases_usd": {
-      "existing_recipient": 0.000753679451,
-      "new_recipient": 0.0011195621460000002,
-      "fast_90th_pct_tip": 0.001126750779245
+      "existing_recipient": 0.0007482424291816351,
+      "new_recipient": 0.0011114856569744056,
+      "fast_90th_pct_tip": 0.001118617464965
      },
      "median_7d_usd": 0.000971
     },
@@ -302,21 +304,21 @@
      "network": "polygon",
      "name": "Polygon PoS",
      "native": "POL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.0193720302021,
-     "fee_usd": 0.0011787299217071786,
-     "price_usd": 0.060847,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.02260277381142,
+     "fee_usd": 0.001382317837985013,
+     "price_usd": 0.061157,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.0193720302021,
+      "existing_recipient": 0.02260277381142,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.02523279301698
+      "fast_90th_pct_tip": 0.02528573381142
      },
      "breakdown": {
-      "base_fee_gwei": 246.456609029,
-      "priority_tip_gwei": 76.410561006,
-      "tip_90th_pct_gwei": 174.089941254,
-      "gas_price_gwei": 322.867170035,
+      "base_fee_gwei": 248.428896857,
+      "priority_tip_gwei": 128.284,
+      "tip_90th_pct_gwei": 173,
+      "gas_price_gwei": 376.712896857,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 60000,
       "gas_new_recipient": null,
@@ -338,9 +340,9 @@
       "gas_fallback_used"
      ],
      "cases_usd": {
-      "existing_recipient": 0.0011787299217071786,
+      "existing_recipient": 0.001382317837985013,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.001535339756704182
+      "fast_90th_pct_tip": 0.001546399622705013
      }
     },
     "arbitrum": {
@@ -348,21 +350,21 @@
      "network": "arbitrum",
      "name": "Arbitrum One",
      "native": "ETH",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.00000167376,
-     "fee_usd": 0.0023919871536,
-     "price_usd": 1429.11,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.00000146844,
+     "fee_usd": 0.002076814692,
+     "price_usd": 1414.3,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.00000167376,
+      "existing_recipient": 0.00000146844,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.00000166608
+      "fast_90th_pct_tip": 0.0000014586
      },
      "breakdown": {
-      "base_fee_gwei": 0.027768,
+      "base_fee_gwei": 0.02431,
       "priority_tip_gwei": 0,
       "tip_90th_pct_gwei": 0,
-      "gas_price_gwei": 0.027896,
+      "gas_price_gwei": 0.024474,
       "gas_price_source": "eth_gasPrice",
       "gas": 60000,
       "gas_new_recipient": null,
@@ -384,9 +386,9 @@
       "gas_fallback_used"
      ],
      "cases_usd": {
-      "existing_recipient": 0.0023919871536,
+      "existing_recipient": 0.002076814692,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.0023810115888
+      "fast_90th_pct_tip": 0.00206289798
      }
     },
     "ton": {
@@ -394,10 +396,10 @@
      "network": "ton",
      "name": "TON (jetton)",
      "native": "TON",
-     "observed_at": "2026-12-04T23:49:20.207Z",
+     "observed_at": "2026-12-05T00:04:18.494Z",
      "fee_native": 0.00661085,
-     "fee_usd": 0.004532365705749999,
-     "price_usd": 0.685595,
+     "fee_usd": 0.00453892366895,
+     "price_usd": 0.686587,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": null,
      "breakdown": {
@@ -429,28 +431,28 @@
    "name": "USD Coin",
    "kind": "stablecoin",
    "default": false,
-   "price_usd": 0.999628,
+   "price_usd": 0.999785,
    "networks": {
     "ethereum": {
      "asset": "usdc",
      "network": "ethereum",
      "name": "Ethereum (ERC-20)",
      "native": "ETH",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.006048262250485,
-     "fee_usd": 8.643632064790618,
-     "price_usd": 1429.11,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.002629885371945,
+     "fee_usd": 3.719446881541814,
+     "price_usd": 1414.3,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.006048262250485,
-      "new_recipient": 0.005850344499611437,
-      "fast_90th_pct_tip": 0.00664704229943
+      "existing_recipient": 0.002629885371945,
+      "new_recipient": 0.002543827430619969,
+      "fast_90th_pct_tip": 0.002924878109465
      },
      "breakdown": {
-      "base_fee_gwei": 91.389191921,
-      "priority_tip_gwei": 1.660996548,
-      "tip_90th_pct_gwei": 10.872997301,
-      "gas_price_gwei": 93.050188469,
+      "base_fee_gwei": 38.459774953,
+      "priority_tip_gwei": 2,
+      "tip_90th_pct_gwei": 6.538349808,
+      "gas_price_gwei": 40.459774953,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 65000,
       "gas_new_recipient": 62873,
@@ -472,9 +474,9 @@
       "gas_fallback_used"
      ],
      "cases_usd": {
-      "existing_recipient": 8.643632064790618,
-      "new_recipient": 8.3607858278397,
-      "fast_90th_pct_tip": 9.499354620538407
+      "existing_recipient": 3.719446881541814,
+      "new_recipient": 3.597735135125822,
+      "fast_90th_pct_tip": 4.136655110216349
      }
     },
     "tron": {
@@ -521,17 +523,17 @@
      },
      "median_7d_usd": 0.412352,
      "stale": true,
-     "stale_reason": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 3 s. To"
+     "stale_reason": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 2 s. To"
     },
     "solana": {
      "asset": "usdc",
      "network": "solana",
      "name": "Solana (SPL)",
      "native": "SOL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.000008,
-     "fee_usd": 0.00046407999999999996,
-     "price_usd": 58.01,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.0000080002,
+     "fee_usd": 0.000456251406,
+     "price_usd": 57.03,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
       "new_recipient_rent_sol": 0.00148844
@@ -539,9 +541,9 @@
      "breakdown": {
       "base_fee_lamports": 5000,
       "priority_fee_microlamports_per_cu": {
-       "p50": 0,
-       "p75": 15000,
-       "p90": 139557
+       "p50": 15001,
+       "p75": 15001,
+       "p90": 15001
       },
       "compute_units": 200000,
       "tip_lamports": 3000,
@@ -561,7 +563,7 @@
      ],
      "flags": [],
      "cases_usd": {
-      "new_recipient_rent_sol": 0.08634440439999999
+      "new_recipient_rent_sol": 0.0848857332
      },
      "median_7d_usd": 0.000356
     },
@@ -570,21 +572,21 @@
      "network": "bsc",
      "name": "BNB Smart Chain (BEP-20)",
      "native": "BNB",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.000003,
-     "fee_usd": 0.00129669,
-     "price_usd": 432.23,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.00000300001332,
+     "fee_usd": 0.0012873357157452,
+     "price_usd": 429.11,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.000003,
+      "existing_recipient": 0.00000300001332,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.000004485
+      "fast_90th_pct_tip": 0.0000045
      },
      "breakdown": {
       "base_fee_gwei": 0,
-      "priority_tip_gwei": 0.05,
-      "tip_90th_pct_gwei": 0.07475,
-      "gas_price_gwei": 0.05,
+      "priority_tip_gwei": 0.050000222,
+      "tip_90th_pct_gwei": 0.075,
+      "gas_price_gwei": 0.050000222,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 60000,
       "gas_new_recipient": null,
@@ -606,9 +608,9 @@
       "gas_fallback_used"
      ],
      "cases_usd": {
-      "existing_recipient": 0.00129669,
+      "existing_recipient": 0.0012873357157452,
       "new_recipient": null,
-      "fast_90th_pct_tip": 0.0019385515500000001
+      "fast_90th_pct_tip": 0.001930995
      }
     },
     "polygon": {
@@ -616,21 +618,21 @@
      "network": "polygon",
      "name": "Polygon PoS",
      "native": "POL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.019695220239305037,
-     "fee_usd": 0.0011983950659009935,
-     "price_usd": 0.060847,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.02283811057991988,
+     "fee_usd": 0.0013967103287361603,
+     "price_usd": 0.061157,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.019695220239305037,
-      "new_recipient": 0.025444193068948243,
-      "fast_90th_pct_tip": 0.025653760113813283
+      "existing_recipient": 0.02283811057991988,
+      "new_recipient": 0.029504483212926775,
+      "fast_90th_pct_tip": 0.025854899028379483
      },
      "breakdown": {
-      "base_fee_gwei": 246.456609029,
-      "priority_tip_gwei": 76.410561006,
-      "tip_90th_pct_gwei": 174.089941254,
-      "gas_price_gwei": 322.867170035,
+      "base_fee_gwei": 246.105117882,
+      "priority_tip_gwei": 128.284,
+      "tip_90th_pct_gwei": 177.738737602,
+      "gas_price_gwei": 374.389117882,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 61001,
       "gas_new_recipient": 78807,
@@ -650,36 +652,36 @@
      ],
      "flags": [],
      "cases_usd": {
-      "existing_recipient": 0.0011983950659009935,
-      "new_recipient": 0.0015482028156662937,
-      "fast_90th_pct_tip": 0.0015609543416451968
+      "existing_recipient": 0.0013967103287361603,
+      "new_recipient": 0.0018044056798529628,
+      "fast_90th_pct_tip": 0.0015812080598786042
      },
-     "median_7d_usd": 0.001489
+     "median_7d_usd": 0.001488
     },
     "arbitrum": {
      "asset": "usdc",
      "network": "arbitrum",
      "name": "Arbitrum One",
      "native": "ETH",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.00000167376,
-     "fee_usd": 0.0023919871536,
-     "price_usd": 1429.11,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 5.34648816e-7,
+     "fee_usd": 0.0007561538204688,
+     "price_usd": 1414.3,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "existing_recipient": 0.00000167376,
-      "new_recipient": 0.000037372243304,
-      "fast_90th_pct_tip": 0.00000166608
+      "existing_recipient": 5.34648816e-7,
+      "new_recipient": 5.29636944e-7,
+      "fast_90th_pct_tip": 5.34648816e-7
      },
      "breakdown": {
-      "base_fee_gwei": 0.027768,
+      "base_fee_gwei": 0.024568,
       "priority_tip_gwei": 0,
       "tip_90th_pct_gwei": 0,
-      "gas_price_gwei": 0.027896,
+      "gas_price_gwei": 0.024568,
       "gas_price_source": "eth_gasPrice",
-      "gas": 60000,
-      "gas_new_recipient": 1339699,
-      "gas_source": "config fallback",
+      "gas": 21762,
+      "gas_new_recipient": 21558,
+      "gas_source": "eth_estimateGas",
       "note": "estimateGas on Arbitrum includes the L1 data cost."
      },
      "eta_min": 1,
@@ -693,13 +695,11 @@
       "data/raw/evm-arbitrum-feehistory/latest.json",
       "data/raw/evm-arbitrum-usdc-estimategas/latest.json"
      ],
-     "flags": [
-      "gas_estimate_out_of_range"
-     ],
+     "flags": [],
      "cases_usd": {
-      "existing_recipient": 0.0023919871536,
-      "new_recipient": 0.05340904662817944,
-      "fast_90th_pct_tip": 0.0023810115888
+      "existing_recipient": 0.0007561538204688,
+      "new_recipient": 0.0007490655298991999,
+      "fast_90th_pct_tip": 0.0007561538204688
      },
      "median_7d_usd": 0.000739
     }
@@ -711,29 +711,29 @@
    "name": "Bitcoin",
    "kind": "native",
    "default": false,
-   "price_usd": 45592,
+   "price_usd": 45298,
    "networks": {
     "bitcoin": {
      "asset": "btc",
      "network": "bitcoin",
      "name": "Bitcoin",
      "native": "BTC",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.0000168,
-     "fee_usd": 0.7659455999999999,
-     "price_usd": 45592,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.0000252,
+     "fee_usd": 1.1415096,
+     "price_usd": 45298,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "fastest_btc": 0.0000168,
-      "half_hour_btc": 0.0000154,
-      "hour_btc": 0.000014,
+      "fastest_btc": 0.0000252,
+      "half_hour_btc": 0.0000224,
+      "hour_btc": 0.0000196,
       "economy_btc": 0.0000028
      },
      "breakdown": {
       "sat_per_vbyte": {
-       "fastest": 12,
-       "half_hour": 11,
-       "hour": 10,
+       "fastest": 18,
+       "half_hour": 16,
+       "hour": 14,
        "economy": 2,
        "minimum": 1
       },
@@ -752,12 +752,12 @@
      ],
      "flags": [],
      "cases_usd": {
-      "fastest_btc": 0.7659455999999999,
-      "half_hour_btc": 0.7021168000000001,
-      "hour_btc": 0.638288,
-      "economy_btc": 0.12765759999999998
+      "fastest_btc": 1.1415096,
+      "half_hour_btc": 1.0146751999999999,
+      "hour_btc": 0.8878408,
+      "economy_btc": 0.12683439999999999
      },
-     "median_7d_usd": 0.167919
+     "median_7d_usd": 0.167933
     }
    }
   },
@@ -767,7 +767,7 @@
    "name": "Ether",
    "kind": "native",
    "default": false,
-   "price_usd": 1429.11,
+   "price_usd": 1414.3,
    "networks": {
     "ethereum": {
      "asset": "eth",
@@ -809,10 +809,10 @@
      },
      "median_7d_usd": 0.00337,
      "stale": true,
-     "stale_reason": "anomaly_823.0x_7d_median",
+     "stale_reason": "anomaly_354.2x_7d_median",
      "rejected": {
-      "fee_usd": 2.7925580517015844,
-      "observed_at": "2026-12-04T23:49:20.207Z"
+      "fee_usd": 1.2016674540365857,
+      "observed_at": "2026-12-05T00:04:18.494Z"
      }
     },
     "arbitrum": {
@@ -820,19 +820,19 @@
      "network": "arbitrum",
      "name": "Arbitrum One",
      "native": "ETH",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 5.85816e-7,
-     "fee_usd": 0.00083719550376,
-     "price_usd": 1429.11,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 5.19582e-7,
+     "fee_usd": 0.0007348448226,
+     "price_usd": 1414.3,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "fast_90th_pct_tip": 5.83128e-7
+      "fast_90th_pct_tip": 5.18028e-7
      },
      "breakdown": {
-      "base_fee_gwei": 0.027768,
+      "base_fee_gwei": 0.024668,
       "priority_tip_gwei": 0,
       "tip_90th_pct_gwei": 0,
-      "gas_price_gwei": 0.027896,
+      "gas_price_gwei": 0.024742,
       "gas_price_source": "eth_gasPrice",
       "gas": 21000,
       "gas_new_recipient": null,
@@ -851,7 +851,7 @@
      ],
      "flags": [],
      "cases_usd": {
-      "fast_90th_pct_tip": 0.0008333540560799999
+      "fast_90th_pct_tip": 0.0007326470003999999
      },
      "median_7d_usd": 0.000695
     }
@@ -863,17 +863,17 @@
    "name": "Solana",
    "kind": "native",
    "default": false,
-   "price_usd": 58.01,
+   "price_usd": 57.03,
    "networks": {
     "solana": {
      "asset": "sol",
      "network": "solana",
      "name": "Solana (SPL)",
      "native": "SOL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
+     "observed_at": "2026-12-05T00:04:18.494Z",
      "fee_native": 0.000005,
-     "fee_usd": 0.00029005000000000003,
-     "price_usd": 58.01,
+     "fee_usd": 0.00028515,
+     "price_usd": 57.03,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": null,
      "breakdown": {
@@ -909,26 +909,26 @@
    "name": "BNB",
    "kind": "native",
    "default": false,
-   "price_usd": 432.23,
+   "price_usd": 429.11,
    "networks": {
     "bsc": {
      "asset": "bnb",
      "network": "bsc",
      "name": "BNB Smart Chain (BEP-20)",
      "native": "BNB",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.00000105,
-     "fee_usd": 0.0004538415,
-     "price_usd": 432.23,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.000001050004662,
+     "fee_usd": 0.00045056750051082004,
+     "price_usd": 429.11,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
       "fast_90th_pct_tip": 0.000001575
      },
      "breakdown": {
       "base_fee_gwei": 0,
-      "priority_tip_gwei": 0.05,
+      "priority_tip_gwei": 0.050000222,
       "tip_90th_pct_gwei": 0.075,
-      "gas_price_gwei": 0.05,
+      "gas_price_gwei": 0.050000222,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 21000,
       "gas_new_recipient": null,
@@ -947,7 +947,7 @@
      ],
      "flags": [],
      "cases_usd": {
-      "fast_90th_pct_tip": 0.00068076225
+      "fast_90th_pct_tip": 0.00067584825
      },
      "median_7d_usd": 0.000585
     }
@@ -959,17 +959,17 @@
    "name": "Tron",
    "kind": "native",
    "default": false,
-   "price_usd": 0.265777,
+   "price_usd": 0.26571,
    "networks": {
     "tron": {
      "asset": "trx",
      "network": "tron",
      "name": "Tron (TRC-20)",
      "native": "TRX",
-     "observed_at": "2026-12-04T23:49:20.207Z",
+     "observed_at": "2026-12-05T00:04:18.494Z",
      "fee_native": 0.268,
-     "fee_usd": 0.071228236,
-     "price_usd": 0.265777,
+     "fee_usd": 0.07121028,
+     "price_usd": 0.26571,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
       "with_free_daily_bandwidth": 0
@@ -1003,23 +1003,23 @@
    "name": "Toncoin",
    "kind": "native",
    "default": false,
-   "price_usd": 0.685595,
+   "price_usd": 0.686587,
    "networks": {
     "ton": {
      "asset": "ton",
      "network": "ton",
      "name": "TON (jetton)",
      "native": "TON",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.000469264,
-     "fee_usd": 0.00032172505207999995,
-     "price_usd": 0.685595,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.000670406,
+     "fee_usd": 0.00046029204432199996,
+     "price_usd": 0.686587,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": null,
      "breakdown": {
-      "transfers_sampled": 7,
-      "fee_ton_min": 0.000322357,
-      "fee_ton_median": 0.000469264,
+      "transfers_sampled": 6,
+      "fee_ton_min": 0.000345339,
+      "fee_ton_median": 0.000670406,
       "note": "Median fee paid by senders of plain TON transfers in the latest blocks."
      },
      "eta_min": 1,
@@ -1043,26 +1043,26 @@
    "name": "Polygon",
    "kind": "native",
    "default": false,
-   "price_usd": 0.060847,
+   "price_usd": 0.061157,
    "networks": {
     "polygon": {
      "asset": "pol",
      "network": "polygon",
      "name": "Polygon PoS",
      "native": "POL",
-     "observed_at": "2026-12-04T23:49:20.207Z",
-     "fee_native": 0.006780210570735,
-     "fee_usd": 0.00041255547259751255,
-     "price_usd": 0.060847,
+     "observed_at": "2026-12-05T00:04:18.494Z",
+     "fee_native": 0.007862171475522,
+     "fee_usd": 0.00048082682092849896,
+     "price_usd": 0.061157,
      "price_source": "https://api.coingecko.com/api/v3/simple/price",
      "cases": {
-      "fast_90th_pct_tip": 0.008831477555943
+      "fast_90th_pct_tip": 0.008900720965164
      },
      "breakdown": {
-      "base_fee_gwei": 246.456609029,
-      "priority_tip_gwei": 76.410561006,
-      "tip_90th_pct_gwei": 174.089941254,
-      "gas_price_gwei": 322.867170035,
+      "base_fee_gwei": 246.105117882,
+      "priority_tip_gwei": 128.284,
+      "tip_90th_pct_gwei": 177.738737602,
+      "gas_price_gwei": 374.389117882,
       "gas_price_source": "eth_feeHistory base + p50 tip",
       "gas": 21000,
       "gas_new_recipient": null,
@@ -1081,7 +1081,7 @@
      ],
      "flags": [],
      "cases_usd": {
-      "fast_90th_pct_tip": 0.0005373689148464638
+      "fast_90th_pct_tip": 0.0005443413920665348
      },
      "median_7d_usd": 0.000513
     }
@@ -1091,34 +1091,37 @@
  "alerts": [
   {
    "asset": "usdt",
+   "network": "tron",
+   "type": "source_failed",
+   "detail": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 3 s. To",
+   "at": "2026-12-05T00:04:18.494Z"
+  },
+  {
+   "asset": "usdt",
    "network": "ethereum",
    "type": "validation",
-   "detail": "anomaly_822.9x_7d_median",
-   "value": 6.180728842144663,
-   "at": "2026-12-04T23:49:20.207Z"
+   "detail": "anomaly_354.1x_7d_median",
+   "value": 2.659633409341261,
+   "at": "2026-12-05T00:04:18.494Z"
   },
   {
    "asset": "usdc",
    "network": "tron",
    "type": "source_failed",
-   "detail": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 3 s. To",
-   "at": "2026-12-04T23:49:20.207Z"
+   "detail": "HTTP 429: {\"Error\":\"request credit rate exceeded the allowed_credit(300 credits\\/s), and the query server is suspended for 2 s. To",
+   "at": "2026-12-05T00:04:18.494Z"
   },
   {
    "asset": "eth",
    "network": "ethereum",
    "type": "validation",
-   "detail": "anomaly_823.0x_7d_median",
-   "value": 2.7925580517015844,
-   "at": "2026-12-04T23:49:20.207Z"
+   "detail": "anomaly_354.2x_7d_median",
+   "value": 1.2016674540365857,
+   "at": "2026-12-05T00:04:18.494Z"
   }
  ],
  "sparklines_7d": {
   "usdt:tron": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    1.932857
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     1.932568
@@ -3197,10 +3200,6 @@
    ]
   ],
   "usdt:ethereum": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.00543
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.003773
@@ -5535,10 +5534,6 @@
    ]
   ],
   "usdt:solana": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000359
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000359
@@ -8218,13 +8213,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000305
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000456
    ]
   ],
   "usdt:bsc": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.001317
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.00097
@@ -10904,13 +10899,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000754
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000748
    ]
   ],
   "usdt:ton": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.006388
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.006401
@@ -13590,13 +13585,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.004532
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.004539
    ]
   ],
   "usdc:tron": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.422742
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.422679
@@ -14371,10 +14366,6 @@
    ]
   ],
   "usdc:solana": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000359
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000359
@@ -17054,13 +17045,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000464
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000456
    ]
   ],
   "usdc:polygon": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.001535
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.001567
@@ -19740,13 +19731,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.001198
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.001397
    ]
   ],
   "usdc:arbitrum": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000727
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000729
@@ -22402,13 +22393,13 @@
    [
     "2026-12-04T23:34:33.495Z",
     0.001113
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000756
    ]
   ],
   "btc:bitcoin": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.083905
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.251731
@@ -25032,13 +25023,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.765946
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    1.14151
    ]
   ],
   "eth:ethereum": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.002453
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.001705
@@ -27373,10 +27364,6 @@
    ]
   ],
   "eth:arbitrum": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000699
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000704
@@ -30052,13 +30039,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000837
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000735
    ]
   ],
   "sol:solana": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000359
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000359
@@ -32738,13 +32725,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.00029
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000285
    ]
   ],
   "bnb:bsc": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000641
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000583
@@ -35424,13 +35411,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000454
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000451
    ]
   ],
   "trx:tron": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.08058
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.080568
@@ -38110,13 +38097,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.071228
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.07121
    ]
   ],
   "ton:ton": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000459
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000566
@@ -40732,13 +40719,13 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000322
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.00046
    ]
   ],
   "pol:polygon": [
-   [
-    "2026-11-28T00:04:20.069Z",
-    0.000528
-   ],
    [
     "2026-11-28T00:19:19.294Z",
     0.000539
@@ -43418,6 +43405,10 @@
    [
     "2026-12-04T23:49:20.207Z",
     0.000413
+   ],
+   [
+    "2026-12-05T00:04:18.494Z",
+    0.000481
    ]
   ]
  },
@@ -43425,13 +43416,15 @@
   "needed": true,
   "moved": [
    "usdt:solana",
+   "usdt:polygon",
    "usdt:arbitrum",
    "usdc:ethereum",
-   "usdc:solana",
+   "usdc:polygon",
    "usdc:arbitrum",
    "btc:bitcoin",
    "eth:arbitrum",
-   "ton:ton"
+   "ton:ton",
+   "pol:polygon"
   ]
  }
 }
